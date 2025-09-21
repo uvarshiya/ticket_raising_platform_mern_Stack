@@ -1,0 +1,7 @@
+/* Dark KPI card variant (admin metrics) */
+.card.kpi {
+  background:#2760af;      /* gray‑800 */
+  color:#fff;
+}
+.card.kpi h2,
+.card.kpi p { color:#fff; }

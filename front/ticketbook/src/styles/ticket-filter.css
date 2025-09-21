@@ -1,0 +1,54 @@
+.ticket-filter-container {
+background-color: #a43030;
+padding: 20px 24px;
+border-radius: 12px;
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+margin-bottom: 24px;
+display: flex;
+flex-wrap: wrap;
+gap: 16px;
+align-items: center;
+justify-content: space-between;
+}
+
+.ticket-filter-container label {
+font-weight: 600;
+font-size: 14px;
+margin-right: 8px;
+color: #333;
+}
+
+.ticket-filter-container select {
+padding: 8px 12px;
+border-radius: 6px;
+border: 1px solid #ccc;
+font-size: 14px;
+background-color: #fff;
+transition: border-color 0.2s;
+}
+
+.ticket-filter-container select:focus {
+border-color: #007bff;
+outline: none;
+}
+
+.ticket-filter-group {
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+.ticket-filter-reset {
+padding: 6px 12px;
+font-size: 13px;
+border: none;
+background-color: #dc3545;
+color: #fff;
+border-radius: 6px;
+cursor: pointer;
+transition: background-color 0.2s ease;
+}
+
+.ticket-filter-reset:hover {
+background-color: #c82333;
+}

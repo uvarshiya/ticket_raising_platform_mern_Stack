@@ -1,0 +1,61 @@
+/*  ─────────────────────────────────────────────
+    TicketForm component (pure‑CSS styling only)
+    ───────────────────────────────────────────── */
+.ticket-form {
+  max-width: 520px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 28px 32px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.06);
+  margin-bottom: 32px;
+}
+
+.ticket-form h2 {
+  margin: 0 0 20px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1f2937;          /* gray‑800 */
+}
+
+/* each row (label + control) */
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+/* text inputs, textarea, select  */
+.form-control {
+  width: 100%;
+  padding: 10px 14px;
+  font: inherit;
+  border: 1px solid #d1d5db;      /* gray‑300 */
+  border-radius: 8px;
+  outline: none;
+  transition: border-color .2s;
+}
+.form-control:focus {
+  border-color: var(--color-primary, #2563eb);   /* fall‑back if no var */
+}
+
+/* two‑column helper (used for CreatedBy + Priority) */
+.inline-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* submit button */
+.btn-submit {
+  background: var(--color-primary, #2563eb);
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background .2s;
+}
+.btn-submit:hover   { background: #1e4fd1; }    /* darker blue */
+.btn-submit:disabled{ opacity: .6; cursor: not-allowed; }

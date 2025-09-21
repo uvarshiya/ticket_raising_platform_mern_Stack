@@ -1,0 +1,10 @@
+/* Soft radial backdrop unique to the User Dashboard */
+.user-backdrop {
+  background: radial-gradient(circle at top right,
+              var(--color-primary-light) 0%,
+              #d75252 60%);
+}
+.h2{
+  text-align: center;
+  color: aqua;
+}
